@@ -1,9 +1,9 @@
 {
-  "update": "1.3-261008",
-  "appnum": 5153,
-  "appver": "5.15.3",
+  "update": "1.3-261203",
+  "appnum": 5154,
+  "appver": "5.15.4",
   "appsize": "6.8 MB",
-  "appurl": "https://github.com/k-nacion/rc-store/releases/download/5.15.3/5.15.3.apk",
-  "winurl": "https://github.com/k-nacion/rc-store/releases/download/5.15.3/5.15.3.exe",
-  "appnote": "What's New in v5.15.3:\n- Miruro Android TV Fix: migrated to v1 REST API with native XOR catalog decoding and ExoPlayer CDN header routing\n- Standalone Re:ANIME Source: added standalone source selection and playback routing on Android TV\n- Domain Benchmark Health Checks: fixed sidebar validation for Miruro and purged dead KickAss proxy domains\n- Authentication Polling Resilience: restored AniList and MyAnimeList OAuth token relay with timeout guards\n- Trakt Login UI Polish: enhanced QR code dialog contrast for better visibility on TV screens"
+  "appurl": "https://github.com/animetv-fork/rc-store/releases/download/5.15.4/5.15.4.apk",
+  "winurl": "https://github.com/animetv-fork/rc-store/releases/download/5.15.4/5.15.4.exe",
+  "appnote": "What's New in v5.15.4:\n- Auto Source Default: promoted Auto Source and Movies & TV to the main sidebar and set Auto Source as the default provider\n- Subtitle Fixes: fixed variable font outline rendering (paint-order), timeline scrub dialogue lookup, and multi-track subtitle selection\n- Android TV Stability: hardened low-RAM memory usage with largeHeap and bounded buffers\n- Playback & Integrations: updated Movie/TV and anime providers, Trakt pairing notice, and TMDB/AniList/MAL progress bars\n- Windows Desktop: added automatic in-app update checking and installer support"
 }
